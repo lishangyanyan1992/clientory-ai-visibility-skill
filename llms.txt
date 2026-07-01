@@ -1,0 +1,26 @@
+# Clientory AI Visibility Scanner for Law Firms
+
+> Open-source Agent Skill for Codex, Claude Code, and Agent Skills-compatible AI tools. It measures whether web-grounded AI models mention and recommend a law firm.
+
+Canonical skill: skills/scan-ai-visibility/SKILL.md
+Repository: https://github.com/lishangyanyan1992/clientory-ai-visibility-skill
+License: Apache-2.0
+Scope: law firms only
+
+Capabilities:
+- One-question-at-a-time law-firm onboarding
+- Bring-your-own-key support for OpenAI, Anthropic, Gemini, xAI, Perplexity, OpenRouter, and compatible APIs
+- Mandatory user review and approval of every test prompt
+- Web-grounded prompt testing across one or more providers
+- Mention coverage, rank, quality, competitor, and share-of-voice analysis
+- Prompt-by-prompt evidence and raw JSON results
+- Prioritized, evidence-based recommendations with measurable next-scan targets
+- Follow-up analysis without new provider requests
+
+Security:
+- Never request keys in chat
+- Store keys locally and omit them from all reports
+- Preview request counts and require explicit consent
+
+Install and usage instructions: README.md
+Agent operating instructions: AGENTS.md

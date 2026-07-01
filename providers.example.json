@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "id": "custom-provider",
+      "name": "Custom Provider",
+      "protocol": "openai-chat",
+      "base_url": "https://api.example.com/v1",
+      "model": "example-model",
+      "api_key_env": "CUSTOM_PROVIDER_API_KEY",
+      "mode": "web"
+    }
+  ]
+}

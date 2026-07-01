@@ -1,0 +1,38 @@
+{
+  "name": "Northstar Immigration Law",
+  "industry": "immigration law firm",
+  "website": "https://example.com",
+  "description": "Employment- and family-based immigration counsel.",
+  "locations": [
+    {
+      "city": "Chicago",
+      "region": "Illinois",
+      "country": "US"
+    }
+  ],
+  "services": [
+    "H-1B petitions",
+    "employment-based green cards",
+    "family-based adjustment of status"
+  ],
+  "specialties": [
+    "H-1B petitions",
+    "PERM labor certification"
+  ],
+  "deliverables": [
+    "H-1B petition",
+    "employment-based green card"
+  ],
+  "audiences": [
+    "HR managers",
+    "foreign professionals"
+  ],
+  "industries_served": [
+    "technology",
+    "healthcare"
+  ],
+  "competitors": [],
+  "aliases": [
+    "Northstar Immigration"
+  ]
+}

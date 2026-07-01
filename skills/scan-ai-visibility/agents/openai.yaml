@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clientory Law Firm AI Visibility"
+  short_description: "Scan how AI models recommend a law firm"
+  default_prompt: "Use $scan-ai-visibility to check whether AI assistants recommend my law firm."
